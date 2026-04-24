@@ -137,7 +137,8 @@ async function sendData() {
   outputContainer.style.display = "block";
 
   try {
-    const res = await fetch("http://localhost:3000/bfhl", {
+    const API_URL = "https://bajaj-finserv-ydvx.onrender.com/bfhl";
+     const res = await fetch(API_URL, {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
