@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nitin Keshav (RA2311003050064)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <h1>Hierarchy Builder</h1>
+      <p class="subtitle">Paste relationships and generate a clean JSON response...</p>
+      <label for="input">Relationships</label>
+      <textarea id="input" placeholder="Example: A->B, A->C, B->D"></textarea>
+      <p class="samples-title">Sample relationships</p>
+      <div class="samples" id="samples"></div>
+      <button id="submit-btn" onclick="sendData()">Build Hierarchy</button>
+      <div id="output-container" class="output-container" style="display: none;">
+        <div id="output"></div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
